@@ -126,6 +126,7 @@ AI-Native 转型正在与制造业历史押韵。重读它们，省得重新踩�
 | 工作 | 是什么 |
 |---|---|
 | [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | Agent↔系统访问的开放标准——Agent 时代的螺纹公差（原则 1 的具象化）。 |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 循证健康 Zero-PHI 只读知识路由：12 个工具的免鉴权 Remote MCP 与 OpenAPI（`https://healthvietnam.com/mcp`）、60 个确定性临床计算器（替代模型心算）、52 项健康测评、134,700+ 医疗机构目录及 5 个 `SKILL.md` 技能包——通过标准化接口路由事实源并将临床问责留给人类（原则 1–3）。 |
 
 ## Agent 安全与权限
 

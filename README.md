@@ -127,6 +127,7 @@ Knowledge-base projects grew omnipotent and organizations grew confused. The dia
 | Work | What it is |
 |---|---|
 | [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | The open standard for agent↔system access — the screw gauge of the agent era (Principle 1, embodied). |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Zero-PHI read-only knowledge routing for evidence-based health: 12-tool Remote MCP and OpenAPI (`https://healthvietnam.com/mcp`), 60 deterministic clinical calculators (not LLM arithmetic), 52 quizzes, 134,700+ medical facilities, and 5 `SKILL.md` packs — standardized interfaces keeping clinical accountability with humans (Principles 1–3). |
 
 ## Agent security and permissions
 
